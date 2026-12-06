@@ -1,0 +1,20 @@
+{
+  "name": "scim2_tester",
+  "package": "scim2-tester",
+  "version": "1.0.0",
+  "title": "مكتبة scim2_tester — مكتبة scim2_tester للغة APL للغة APL",
+  "description": "مكتبة scim2_tester للغة APL. كلمات عربية للغة APL تلف حزمة scim2_tester.",
+  "entry": "scim2_tester_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "scim2-tester"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "scim2_tester"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-scim2_tester"
+}
