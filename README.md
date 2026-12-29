@@ -1,3 +1,5 @@
+Last updated: 2026-12-06
+
 # مكتبة scim2_tester للغة APL
 
 مكتبة scim2_tester للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `scim2_tester`.
